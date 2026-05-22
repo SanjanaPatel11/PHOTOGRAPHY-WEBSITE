@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aryan Lens</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#06080f;
+color:#e6e6e6;
+}
+
+.sidebar{
+position:fixed;
+left:0;
+top:0;
+width:240px;
+height:100vh;
+background:#0d111a;
+padding:30px 20px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+border-right:1px solid rgba(255,255,255,0.06);
+}
+
+.logo{
+font-size:1.4rem;
+font-weight:600;
+}
+
+.menu{
+margin-top:40px;
+display:flex;
+flex-direction:column;
+gap:14px;
+}
+
+.menu a{
+color:#9aa3b2;
+text-decoration:none;
+font-size:.9rem;
+}
+
+.menu a:hover{
+color:#4fd1ff;
+}
+
+.main{
+margin-left:240px;
+}
+
+.hero{
+padding:90px 60px;
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.heroText{
+flex:1;
+}
+
+.heroText h1{
+font-size:3rem;
+line-height:1.1;
+}
+
+.heroText span{
+color:#4fd1ff;
+}
+
+.heroText p{
+margin-top:15px;
+color:#9aa3b2;
+max-width:480px;
+}
+
+.cta{
+margin-top:20px;
+display:inline-block;
+padding:10px 18px;
+background:#4fd1ff;
+color:#000;
+text-decoration:none;
+border-radius:6px;
+font-size:.9rem;
+}
+
+.infoBox{
+flex:.6;
+background:#111827;
+padding:25px;
+border-radius:10px;
+}
+
+.section{
+padding:60px;
+}
+
+.title{
+font-size:1.6rem;
+margin-bottom:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+
+.card{
+background:#111827;
+padding:18px;
+border-radius:10px;
+}
+
+.card p{
+font-size:.85rem;
+color:#9aa3b2;
+margin-top:6px;
+}
+
+.price{
+margin-top:10px;
+color:#4fd1ff;
+font-weight:600;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+max-width:420px;
+}
+
+input,textarea,select{
+padding:10px;
+background:#111827;
+border:1px solid #1f2937;
+color:#fff;
+}
+
+button{
+padding:10px;
+background:#4fd1ff;
+border:none;
+cursor:pointer;
+}
+
+@media(max-width:800px){
+.sidebar{display:none;}
+.main{margin:0;}
+.hero{flex-direction:column;padding:40px 20px;}
+.section{padding:40px 20px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+<div>
+<div class="logo">Aryan Lens</div>
+<div class="menu">
+<a href="#work">Work</a>
+<a href="#services">Services</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+<small style="color:#6b7280;">Based in Mumbai · Available globally</small>
+</div>
+
+<div class="main">
+
+<section class="hero">
+<div class="heroText">
+<h1>Framing <span>real moments</span> as they happen</h1>
+<p>
+I usually focus on capturing things naturally whether it is a quiet portrait or a busy wedding day, the idea is to keep it real and simple.
+</p>
+<a href="#work" class="cta">View Work</a>
+</div>
+
+<div class="infoBox">
+<strong>Now Booking</strong>
+<p style="margin-top:8px;color:#9aa3b2;">
+A few dates are still open for upcoming shoots.
+</p>
+</div>
+</section>
+
+<section class="section" id="work">
+<div class="title">Recent Work</div>
+<div class="grid">
+<div class="card">
+<h4>Wedding Moments</h4>
+<p>Captured as they happened, without forced direction</p>
+</div>
+
+<div class="card">
+<h4>Beach Visuals</h4>
+<p>Minimal shots using natural light and space</p>
+</div>
+
+<div class="card">
+<h4>Portrait Shots</h4>
+<p>Focused on expression rather than poses</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="services">
+<div class="title">Services</div>
+<div class="grid">
+
+<div class="card">
+<h4>Portrait</h4>
+<p>Short session with edited photos</p>
+<div class="price">₹10,000</div>
+</div>
+
+<div class="card">
+<h4>Wedding</h4>
+<p>Full event coverage</p>
+<div class="price">₹60,000</div>
+</div>
+
+<div class="card">
+<h4>Editorial</h4>
+<p>Custom shoot for brands</p>
+<div class="price">₹25,000</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="reviews">
+<div class="title">Feedback</div>
+<div class="grid">
+<div class="card">“Photos felt natural, not staged.”</div>
+<div class="card">“Easy to work with and very calm.”</div>
+<div class="card">“Good sense of timing and detail.”</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="title">Contact</div>
+
+<form>
+<input placeholder="Name">
+<input placeholder="Email">
+
+<select>
+<option>Portrait</option>
+<option>Wedding</option>
+<option>Editorial</option>
+</select>
+
+<textarea placeholder="Tell me what you're planning..."></textarea>
+<button>Send</button>
+</form>
+
+</section>
+
+</div>
+
+</body>
+</html>
